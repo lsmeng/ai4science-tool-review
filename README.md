@@ -32,11 +32,20 @@ Skills and connectors run code on your machine. Please look through the reposito
 - `tested-with-caveats`: reproduced, with notable limitations
 - `needs-changes`: installation failed or the cases did not match
 
-After `needs-changes` the author may push fixes and post the new commit on the same issue, for a brief re-check by the reviewer (if willing) or the organizer. A label applies only to the version that was reviewed.
+After `needs-changes` the author may push fixes and post the new commit on the same issue, for a brief re-check by the reviewer (if willing) or the organizer. A label applies only to the version that was reviewed. When Lingsen sets `tested` or `tested-with-caveats`, the tool is automatically listed below with its reviewed commit and report; removing that label or setting `needs-changes` removes the listing.
+
+## Tested tools
+
+<!-- tested-tools:start -->
+| Tool | Version | Field | Result | Reviewer | Report | Date |
+| --- | --- | --- | --- | --- | --- | --- |
+
+None yet.
+<!-- tested-tools:end -->
 
 ## Recognition
 
-Reviewers and the tools they reviewed are listed on the Discourse.
+Reviewers and the tools they reviewed are listed on the Discourse. Authors of tools that pass receive one issue comment with a badge they may paste at the top of their README; it applies only to the reviewed commit. We do not edit authors' repositories.
 
 ## Organizer
 
