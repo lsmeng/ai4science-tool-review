@@ -1,6 +1,6 @@
 # AI for Science tool review (pilot)
 
-An informal, community-run review for Claude skills and connectors, run as a one-month pilot by members of the AI for Science community (9 November to 9 December 2026). Discussion and announcements are on the AI for Science Discourse. This is a community experiment, not an official Anthropic review or certification.
+An informal, community-run review for Claude skills and connectors, run as a pilot by members of the AI for Science community. It started on 9 November 2026 and is open, with no end date. Discussion and announcements are on the AI for Science Discourse. This is a community experiment, not an official Anthropic review or certification.
 
 ## Why
 
@@ -34,7 +34,7 @@ After `needs-changes` the author may push fixes and post the new commit on the s
 
 ## Recognition
 
-Reviewers and the tools they reviewed are listed on the Discourse at the end of the pilot.
+Reviewers and the tools they reviewed are listed on the Discourse.
 
 ## Organizer
 
