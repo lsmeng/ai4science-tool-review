@@ -10,6 +10,8 @@ Anyone can share a skill or connector on GitHub, but a scientist from outside a 
 
 Open a new issue with the **Tool submission** template. You will be asked for a link to the tool and the version or commit, the authors, what it needs to run, a short description, the field, and one or two test cases with known answers that a reviewer can start from. You can submit tools you wrote or tools from your group. Test cases should use open data and free endpoints, so a reviewer does not need paid credentials.
 
+Before a submission goes to a reviewer, an AI agent does a short pre-check: it looks at the form, the repository and the license, and runs the test cases in a container. If something obvious is broken, this is reported back on the issue first, so reviewers do not spend their time on a tool that does not install. The pre-check results are not shown to the reviewer, so they can be compared with the human report later.
+
 To keep the reviews balanced, each group who submits a tool is asked to also review one tool from another group during the pilot, if there is one in a field close to yours (a student or postdoc from the group is fine). Two groups do not review each other's tools. We keep a simple public count of the reviews each group has done.
 
 ## Reviewing
@@ -38,7 +40,7 @@ Reviewers and the tools they reviewed are listed on the Discourse.
 
 ## Organizer
 
-During the pilot Lingsen Meng (UCLA) handles the assignments, and steps in when a submission is not picked up or when author and reviewer disagree. If you would like to help with another field, please reply on the Discourse.
+During the pilot a small script matches submissions to reviewers by field, and Lingsen Meng (UCLA) confirms the assignments and steps in when a submission is not picked up or when author and reviewer disagree. If you would like to help with another field, please reply on the Discourse.
 
 ## Labels
 
